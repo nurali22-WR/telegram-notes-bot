@@ -38,7 +38,7 @@ telegram-notes-bot/
 ### 1. Клонируйте репозиторий
 
 ```bash
-git clone https://github.com/ВАШ_НИК/telegram-notes-bot.git
+git clone https://github.com/nurali22-WR/telegram-notes-bot.git
 ```
 
 ### 2. Перейдите в папку проекта
